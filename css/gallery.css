@@ -1,0 +1,344 @@
+/* =========================================
+   EXPLORE ADDIS ABABA - GALLERY PAGE
+========================================= */
+
+/* GENERAL SETTINGS */
+
+.gallery-page {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #252525;
+    background-color: #ffffff;
+}
+
+.gallery-page *,
+.gallery-page *::before,
+.gallery-page *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.gallery-page .navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 18px 7%;
+    background-color: #172b24;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.gallery-page .logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.gallery-page .navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.gallery-page .navbar nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.gallery-page .navbar nav a:hover,
+.gallery-page .navbar nav a.active {
+    color: #e8aa45;
+}
+
+/* =========================================
+   GALLERY HERO SECTION
+========================================= */
+
+.gallery-page .gallery-hero {
+    width: 100%;
+    min-height: 450px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("../images/gallery/welcome-addis.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 40px 20px;
+    color: #ffffff;
+}
+
+.gallery-page .hero-content {
+    max-width: 750px;
+}
+
+.gallery-page .hero-content span {
+    display: block;
+    color: #e8aa45;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.gallery-page .hero-content h1 {
+    font-size: 60px;
+    margin: 0 0 20px;
+    color: #ffffff;
+}
+
+.gallery-page .hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ffffff;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* =========================================
+   GALLERY INTRODUCTION
+========================================= */
+
+.gallery-page .gallery-intro {
+    text-align: center;
+    padding: 75px 20px 45px;
+}
+
+.gallery-page .section-label {
+    color: #bd8431;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.gallery-page .gallery-intro h2 {
+    color: #172b24;
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+.gallery-page .gallery-intro p {
+    color: #777777;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* =========================================
+   PHOTO GALLERY
+========================================= */
+
+.gallery-page .photo-gallery {
+    width: 100%;
+    padding: 20px 7% 80px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 270px;
+    gap: 22px;
+}
+
+.gallery-page .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+.gallery-page .gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-page .gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-page .image-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    padding: 35px 18px 20px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85),
+        transparent
+    );
+}
+
+.gallery-page .image-caption h3 {
+    color: #ffffff;
+    font-size: 19px;
+    margin: 0;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.gallery-page .gallery-ending {
+    background-color: #172b24;
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.gallery-page .gallery-ending h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 0 0 18px;
+}
+
+.gallery-page .gallery-ending p {
+    color: #dddddd;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.gallery-page .gallery-ending a {
+    display: inline-block;
+    background-color: #e8aa45;
+    color: #172b24;
+
+    padding: 14px 30px;
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.gallery-page .gallery-ending a:hover {
+    background-color: #ffffff;
+    color: #172b24;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.gallery-page footer {
+    background-color: #101d18;
+    color: #ffffff;
+    text-align: center;
+    padding: 23px 15px;
+}
+
+.gallery-page footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .gallery-page .navbar {
+        flex-direction: column;
+        padding: 22px 5%;
+    }
+
+    .gallery-page .navbar nav {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .gallery-page .photo-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .gallery-page .navbar {
+        padding: 20px 15px;
+    }
+
+    .gallery-page .logo {
+        font-size: 20px;
+    }
+
+    .gallery-page .navbar nav {
+        gap: 12px;
+    }
+
+    .gallery-page .navbar nav a {
+        font-size: 12px;
+    }
+
+    .gallery-page .gallery-hero {
+        min-height: 350px;
+    }
+
+    .gallery-page .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .gallery-page .hero-content p {
+        font-size: 15px;
+    }
+
+    .gallery-page .gallery-intro {
+        padding: 55px 18px 35px;
+    }
+
+    .gallery-page .gallery-intro h2 {
+        font-size: 28px;
+    }
+
+    .gallery-page .photo-gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 260px;
+        padding: 15px 5% 55px;
+        gap: 18px;
+    }
+
+    .gallery-page .gallery-ending {
+        padding: 60px 18px;
+    }
+
+    .gallery-page .gallery-ending h2 {
+        font-size: 27px;
+    }
+
+}
